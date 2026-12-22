@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guesthouse Management System - a C++ console-based project.">
+  <title>Guesthouse Management System</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #172033;
+      background: #f4f7fb;
+      line-height: 1.6;
+    }
+    header {
+      padding: 58px 20px;
+      text-align: center;
+      color: white;
+      background: linear-gradient(135deg, #123b63, #167a78);
+    }
+    header h1 { margin: 0 0 12px; font-size: clamp(2rem, 5vw, 3rem); }
+    header p { margin: 0 auto; max-width: 680px; font-size: 1.05rem; }
+    main { width: min(1000px, 92%); margin: 32px auto; }
+    section, .card {
+      background: white;
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 5px 20px rgba(20, 40, 70, .07);
+    }
+    h2 { color: #145b69; margin-top: 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+    }
+    .card h3 { margin-top: 0; color: #164b69; }
+    ul { padding-left: 22px; }
+    .tag {
+      display: inline-block;
+      margin: 5px 5px 0 0;
+      padding: 6px 11px;
+      border-radius: 20px;
+      background: #e6f3f2;
+      color: #145b69;
+      font-size: .9rem;
+    }
+    .note {
+      border-left: 4px solid #e0a12b;
+      background: #fff8e9;
+      padding: 12px 16px;
+      border-radius: 6px;
+    }
+    footer { text-align: center; padding: 24px; color: #667085; }
+    a { color: #126a78; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Guesthouse Management System</h1>
+    <p>A C++ project designed to help manage guesthouse room bookings, guest records, payments, and reports.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About the Project</h2>
+      <p>
+        The Guesthouse Management System is a console-based application developed in C++.
+        It is intended to make common guesthouse tasks easier to organize, including
+        registering guests, managing room bookings, checking room availability, and
+        preparing simple reports.
+      </p>
+      <p class="note">
+        This page introduces the project. The C++ program itself runs in a compatible
+        C++ environment; it does not run inside this website.
+      </p>
+    </section>
+
+    <section>
+      <h2>Main Features</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Room Management</h3>
+          <p>Organize rooms and view their availability.</p>
+        </div>
+        <div class="card">
+          <h3>Guest Registration</h3>
+          <p>Record and manage guest information.</p>
+        </div>
+        <div class="card">
+          <h3>Booking Management</h3>
+          <p>Record bookings and manage check-in and check-out details.</p>
+        </div>
+        <div class="card">
+          <h3>Payments and Reports</h3>
+          <p>Keep payment information and produce management reports.</p>
+        </div>
+        <div class="card">
+          <h3>File Storage</h3>
+          <p>Save and load application records using file operations.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technologies and Concepts</h2>
+      <span class="tag">C++</span>
+      <span class="tag">Functions</span>
+      <span class="tag">Arrays</span>
+      <span class="tag">Strings</span>
+      <span class="tag">Structures</span>
+      <span class="tag">Pointers</span>
+      <span class="tag">File Operations</span>
+    </section>
+
+    <section>
+      <h2>Project Information</h2>
+      <p><strong>Project:</strong> Guesthouse Management System</p>
+      <p><strong>Language:</strong> C++</p>
+      <p><strong>Project type:</strong> Academic programming project</p>
+      <p>
+        To view the source code, open the repository on
+        <a href="https://github.com/tilahunmeseret32-ship-it/Guesthouse_Management">GitHub</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    Guesthouse Management System · C++ Project
+  </footer>
+</body>
+</html>
