@@ -1,134 +1,17 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Guesthouse Management System - a C++ console-based project.">
-  <title>Guesthouse Management System</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      color: #172033;
-      background: #f4f7fb;
-      line-height: 1.6;
-    }
-    header {
-      padding: 58px 20px;
-      text-align: center;
-      color: white;
-      background: linear-gradient(135deg, #123b63, #167a78);
-    }
-    header h1 { margin: 0 0 12px; font-size: clamp(2rem, 5vw, 3rem); }
-    header p { margin: 0 auto; max-width: 680px; font-size: 1.05rem; }
-    main { width: min(1000px, 92%); margin: 32px auto; }
-    section, .card {
-      background: white;
-      border-radius: 14px;
-      padding: 24px;
-      margin-bottom: 20px;
-      box-shadow: 0 5px 20px rgba(20, 40, 70, .07);
-    }
-    h2 { color: #145b69; margin-top: 0; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 16px;
-    }
-    .card h3 { margin-top: 0; color: #164b69; }
-    ul { padding-left: 22px; }
-    .tag {
-      display: inline-block;
-      margin: 5px 5px 0 0;
-      padding: 6px 11px;
-      border-radius: 20px;
-      background: #e6f3f2;
-      color: #145b69;
-      font-size: .9rem;
-    }
-    .note {
-      border-left: 4px solid #e0a12b;
-      background: #fff8e9;
-      padding: 12px 16px;
-      border-radius: 6px;
-    }
-    footer { text-align: center; padding: 24px; color: #667085; }
-    a { color: #126a78; }
-  </style>
-</head>
-<body>
-  <header>
-    <h1>Guesthouse Management System</h1>
-    <p>A C++ project designed to help manage guesthouse room bookings, guest records, payments, and reports.</p>
-  </header>
-
-  <main>
-    <section>
-      <h2>About the Project</h2>
-      <p>
-        The Guesthouse Management System is a console-based application developed in C++.
-        It is intended to make common guesthouse tasks easier to organize, including
-        registering guests, managing room bookings, checking room availability, and
-        preparing simple reports.
-      </p>
-      <p class="note">
-        This page introduces the project. The C++ program itself runs in a compatible
-        C++ environment; it does not run inside this website.
-      </p>
-    </section>
-
-    <section>
-      <h2>Main Features</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>Room Management</h3>
-          <p>Organize rooms and view their availability.</p>
-        </div>
-        <div class="card">
-          <h3>Guest Registration</h3>
-          <p>Record and manage guest information.</p>
-        </div>
-        <div class="card">
-          <h3>Booking Management</h3>
-          <p>Record bookings and manage check-in and check-out details.</p>
-        </div>
-        <div class="card">
-          <h3>Payments and Reports</h3>
-          <p>Keep payment information and produce management reports.</p>
-        </div>
-        <div class="card">
-          <h3>File Storage</h3>
-          <p>Save and load application records using file operations.</p>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Technologies and Concepts</h2>
-      <span class="tag">C++</span>
-      <span class="tag">Functions</span>
-      <span class="tag">Arrays</span>
-      <span class="tag">Strings</span>
-      <span class="tag">Structures</span>
-      <span class="tag">Pointers</span>
-      <span class="tag">File Operations</span>
-    </section>
-
-    <section>
-      <h2>Project Information</h2>
-      <p><strong>Project:</strong> Guesthouse Management System</p>
-      <p><strong>Language:</strong> C++</p>
-      <p><strong>Project type:</strong> Academic programming project</p>
-      <p>
-        To view the source code, open the repository on
-        <a href="https://github.com/tilahunmeseret32-ship-it/Guesthouse_Management">GitHub</a>.
-      </p>
-    </section>
-  </main>
-
-  <footer>
-    Guesthouse Management System · C++ Project
-  </footer>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guesthouse Management System</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="layout"><aside class="sidebar"><div class="brand"><b>GUESTHOUSE</b><small>Management System</small></div>
+<nav><button class="active" data-page="overview">Overview</button><button data-page="rooms">Room management</button><button data-page="guests">Guests</button><button data-page="bookings">Check-in / Check-out</button><button data-page="services">Services</button><button data-page="reports">Reports & receipts</button></nav><small class="local">● Local demo mode</small></aside>
+<main><header><div><small>GUESTHOUSE OPERATIONS</small><h1 id="page-title">Overview</h1></div><button class="primary" onclick="openModal()">＋ Register guest</button></header>
+<section id="overview" class="page active"><div class="hero"><small>MANAGEMENT DASHBOARD</small><h2>Welcome to your guesthouse</h2><p>Manage rooms, guests, stays and payments from one place.</p></div>
+<div class="stats"><article><small>Total rooms</small><b>100</b><span>Rooms 101–610</span></article><article><small>Available rooms</small><b id="available">100</b><span>Ready for check-in</span></article><article><small>Guests registered</small><b id="guestCount">0</b><span>Guest records</span></article><article><small>Occupancy</small><b id="occupancy">0%</b><span id="occupiedLabel">0 rooms occupied</span></article></div>
+<div class="cols"><article class="panel"><h3>Room availability</h3><div class="meter"><b id="free">100</b><span>available</span><div class="bar"><i id="bar"></i></div><b id="busy">0</b><span>occupied</span></div></article><article class="panel"><h3>Quick actions</h3><div class="quick"><button onclick="openModal()">＋ Register guest</button><button onclick="page('bookings')">⇥ Check in guest</button><button onclick="page('services')">＋ Add a service</button><button onclick="page('reports')">▤ View reports</button></div></article></div>
+<article class="panel"><h3>Recent guests</h3><div id="recent"></div></article></section>
+<section id="rooms" class="page"><article class="panel"><div class="heading"><div><h3>Room management</h3><p>100 rooms across 6 floors</p></div><select id="roomFilter" onchange="renderRooms()"><option value="all">All room types</option><option value="0">Single</option><option value="1">Double</option><option value="2">Suite</option></select></div><div id="roomGrid" class="roomgrid"></div></article></section>
+<section id="guests" class="page"><article class="panel"><div class="heading"><div><h3>Guest directory</h3><p>Search and manage guest records</p></div><button class="primary" onclick="openModal()">＋ Register guest</button></div><input id="search" placeholder="Search name or phone" oninput="renderGuests()"><div id="guestTable"></div></article></section>
+<section id="bookings" class="page"><div class="cols"><article class="panel"><h3>Check in</h3><form id="checkin" class="form"><label>Guest<select id="inGuest" required></select></label><label>Room type<select id="inType"><option value="all">Any available type</option><option value="0">Single</option><option value="1">Double</option><option value="2">Suite</option></select></label><label>Nights<input id="nights" type="number" min="1" value="1"></label><button class="primary">Confirm check-in</button></form></article><article class="panel"><h3>Check out & payment</h3><form id="checkout" class="form"><label>Checked-in guest<select id="outGuest" required></select></label><div id="invoice" class="invoice">Select a guest to preview invoice.</div><button class="primary">Complete checkout & payment</button></form></article></div><article class="panel"><h3>Current stays</h3><div id="stays"></div></article></section>
+<section id="services" class="page"><div class="cols"><article class="panel"><h3>Add guest service</h3><form id="serviceForm" class="form"><label>Checked-in guest<select id="serviceGuest" required></select></label><label>Service<select id="serviceChoice"><option value="Breakfast|150">Breakfast · 150 Birr</option><option value="Meals|300">Meals · 300 Birr</option><option value="Laundry|200">Laundry · 200 Birr</option><option value="Room Service|250">Room Service · 250 Birr</option></select></label><button class="primary">Add service charge</button></form></article><article class="panel"><h3>Service prices</h3><p>Breakfast: 150 Birr</p><p>Meals: 300 Birr</p><p>Laundry: 200 Birr</p><p>Room service: 250 Birr</p></article></div><article class="panel"><h3>Service history</h3><div id="serviceTable"></div></article></section>
+<section id="reports" class="page"><div class="stats"><article><small>Total income</small><b id="income">0 Birr</b></article><article><small>Receipts issued</small><b id="receiptCount">0</b></article><article><small>Registered guests</small><b id="reportGuests">0</b></article><article><small>Occupied rooms</small><b id="reportBusy">0</b></article></div><article class="panel"><div class="heading"><h3>Receipts</h3><button class="secondary" onclick="exportData()">Export backup</button></div><div id="receiptTable"></div></article><article class="panel"><h3>Data management</h3><p>Data is stored in this browser on this device. Export a backup before clearing it.</p><button class="danger" onclick="resetData()">Reset all demo data</button></article></section>
+</main></div>
+<div id="modal" class="backdrop"><form id="guestForm" class="modal"><div class="heading"><h3>Register a guest</h3><button type="button" onclick="closeModal()">×</button></div><label>Full name<input id="gName" required maxlength="59"></label><label>Phone<input id="gPhone" required maxlength="19"></label><label>ID / Passport<input id="gId" required maxlength="29"></label><div class="actions"><button type="button" class="secondary" onclick="closeModal()">Cancel</button><button class="primary">Save guest</button></div></form></div><div id="toast"></div><script src="app.js"></script></body></html>
